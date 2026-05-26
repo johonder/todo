@@ -1,4 +1,4 @@
-name = "todo-test"
+name = "todo"
 
 main = "worker.js"
 
